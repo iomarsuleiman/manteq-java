@@ -1,0 +1,27 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.wareed</groupId>
+  <artifactId>manteq-java</artifactId>
+  <version>0.1.0</version>
+  <name>Manteq Java SDK</name>
+  <description>Official Java SDK for Manteq by Wareed</description>
+  <url>https://manteq.wareed.io/docs/cli-sdks</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>Wareed</name>
+      <email>support@wareed.io</email>
+      <organization>Wareed</organization>
+      <organizationUrl>https://wareed.io</organizationUrl>
+    </developer>
+  </developers>
+  <properties>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
+  </properties>
+</project>
